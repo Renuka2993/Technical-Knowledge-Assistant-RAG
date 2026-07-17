@@ -70,7 +70,7 @@ Technical-Knowledge-Assistant-RAG/
 │
 ├── assets/
 │   └── style.css
-|   |__ PojectDemo.mp4
+|   |__ ProjectDemo.mp4
 │
 ├── data/
 │   └── pdf/
