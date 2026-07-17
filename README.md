@@ -12,6 +12,12 @@ This approach improves response accuracy, reduces hallucinations, and allows the
 
 ---
 
+## 🎥 Project Demo
+
+Watch a 3-minute demonstration of the **Technical Knowledge Assistant using RAG**, showcasing the application's workflow, key features, and live question-answering capabilities.
+
+▶️ **Demo Video:** [Project Demo](assets/ProjectDemo.mp4)
+
 ## 🚀 Features
 
 * 📄 PDF document ingestion
@@ -64,6 +70,7 @@ Technical-Knowledge-Assistant-RAG/
 │
 ├── assets/
 │   └── style.css
+|   |__ PojectDemo.mp4
 │
 ├── data/
 │   └── pdf/
